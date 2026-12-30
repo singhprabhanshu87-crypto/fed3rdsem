@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Library Management System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Library Management System</h1>
+      <p>Manage book records using HTML, CSS, JavaScript, Node.js &amp; Express.js</p>
+    </header>
+
+    <section class="card">
+      <h2 id="form-title">Add a New Book</h2>
+      <form id="book-form">
+        <input type="hidden" id="book-id" />
+        <div class="form-grid">
+          <input type="text" id="title" placeholder="Book Title" required />
+          <input type="text" id="author" placeholder="Author Name" required />
+          <input type="text" id="genre" placeholder="Genre" required />
+          <input type="number" id="year" placeholder="Published Year" min="1000" max="2100" required />
+        </div>
+        <div class="actions">
+          <button type="submit" id="submit-btn">Add Book</button>
+          <button type="button" id="cancel-btn" class="secondary hidden">Cancel</button>
+        </div>
+      </form>
+      <p id="message" class="message"></p>
+    </section>
+
+    <section class="card">
+      <div class="list-header">
+        <h2>All Books</h2>
+        <span id="book-count" class="badge">0 books</span>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>Title</th>
+              <th>Author</th>
+              <th>Genre</th>
+              <th>Year</th>
+              <th>Actions</th>
+            </tr>
+          </thead>
+          <tbody id="books-tbody"></tbody>
+        </table>
+      </div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

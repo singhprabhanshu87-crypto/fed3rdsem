@@ -1,0 +1,12 @@
+{
+  "name": "experiment-7-mongodb-setup",
+  "version": "1.0.0",
+  "description": "Create studentDB database and students collection in MongoDB",
+  "main": "setup.js",
+  "scripts": {
+    "start": "node setup.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}

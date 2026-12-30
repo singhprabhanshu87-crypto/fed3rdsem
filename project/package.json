@@ -1,0 +1,10 @@
+{
+  "name": "spendwise",
+  "version": "1.0.0",
+  "private": true,
+  "description": "SpendWise - Simple MERN Expense Tracker ready for Render deployment",
+  "scripts": {
+    "build": "npm --prefix server install --include=dev && npm --prefix client install --include=dev && npm --prefix client run build",
+    "start": "node server/server.js"
+  }
+}

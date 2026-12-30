@@ -1,0 +1,12 @@
+{
+  "name": "experiment-8-mongodb-crud",
+  "version": "1.0.0",
+  "description": "CRUD operations on studentDB.students collection",
+  "main": "operations.js",
+  "scripts": {
+    "start": "node operations.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  }
+}
