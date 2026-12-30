@@ -37,8 +37,12 @@ if (fs.existsSync(clientDistPath)) {
 
 const PORT = process.env.PORT || 5000;
 
-connectDB().then(() => {
-  app.listen(PORT, () => {
-    console.log(`SpendWise server running on port ${PORT}`);
+if (require.main === module) {
+  connectDB().then(() => {
+    app.listen(PORT, () => {
+      console.log(`SpendWise server running on port ${PORT}`);
+    });
   });
-});
+}
+
+module.exports = app;
